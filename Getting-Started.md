@@ -18,9 +18,22 @@ Another alternative is renting a virtual cloud host. This requires no local hard
 
 ##Obtain the source code
 The simplest approach would be to "wget" the raw acesline.c source file from this GitHub repository.
+I am going to assume that your Linux system can get to the public internet and resolve a domain name.
 
-on the linux command line (in the directory you want to work from):
+On the linux command line:
+
+*Change the working directory to the directory you want to work from:
+``cd /root/myaceslintdirectory``
+
+*Download the source file:
+
 ``wget https://raw.githubusercontent.com/autopartsource/aceslint/master/aceslint.c``
+
+Open the file with the _nano_ text editor to verify that it looks like a C source file - you should see line near the top that look like ``#include &lt;stdio.h&gt;``
+``nano aceslint.c``
+
+
+
 
 This is not the "purist". Cloning the repository to your local system would be ideal, but this is a very simple (single source file) project and we won't get hung up on parliamentary procedure. We are here to validate automotive catalog data - not learn how to participate in a git ecosystem. If you already know how to clone a repo, you don't need to be reading this page.
 
