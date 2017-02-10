@@ -22,10 +22,10 @@ I am going to assume that your Linux system can get to the public internet and r
 
 On the linux command line:
 
-*Change the working directory to the directory you want to work from:  
+Change the working directory to the directory you want to work from:  
 ``cd /root/myaceslintdirectory``
 
-*Download the source file:
+Download the source file:
 
 ``wget https://raw.githubusercontent.com/autopartsource/aceslint/master/aceslint.c``
 
