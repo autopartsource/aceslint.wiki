@@ -29,11 +29,10 @@ On the linux command line:
 
 ``wget https://raw.githubusercontent.com/autopartsource/aceslint/master/aceslint.c``
 
-Open the file with the _nano_ text editor to verify that it looks like a C source file - you should see line near the top that look like ``#include <stdio.h>``
+Open the file with the _nano_ text editor to verify that it looks like a C source file
 ``nano aceslint.c``
 
-
-
+You should see lines near the top that look like ``#include <stdio.h>``
 
 This is not the "purist". Cloning the repository to your local system would be ideal, but this is a very simple (single source file) project and we won't get hung up on parliamentary procedure. We are here to validate automotive catalog data - not learn how to participate in a git ecosystem. If you already know how to clone a repo, you don't need to be reading this page.
 
