@@ -29,7 +29,7 @@ On the linux command line:
 
 ``wget https://raw.githubusercontent.com/autopartsource/aceslint/master/aceslint.c``
 
-Open the file with the _nano_ text editor to verify that it looks like a C source file - you should see line near the top that look like ``#include &lt;stdio.h&gt;``
+Open the file with the _nano_ text editor to verify that it looks like a C source file - you should see line near the top that look like ``#include <stdio.h>``
 ``nano aceslint.c``
 
 
