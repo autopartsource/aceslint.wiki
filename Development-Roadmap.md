@@ -2,6 +2,7 @@
 Theses are features that will be implemented in future versions. This list is generally kept in chronological order. If you are interested in a specific feature, contact lsmith@autopartsource.com.
 
 * Filter by model-year range
+* Filter by vehicle Make
 * Filter by part type
 * Item-Asset connections extractor (ITEM1:asset1,asset219,asset52,asset90...)
 * Detection of questionable notes (look for "note" tags that should be translated to coded values)
