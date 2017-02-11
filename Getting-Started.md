@@ -12,8 +12,9 @@ https://getfedora.org/en/workstation/download/
 Download _Ubuntu_ at  
 https://www.ubuntu.com/download/desktop
 
-Another alternative is renting a virtual cloud host. This requires no local hardware and can be done for about $10 per month. Our host of choice is _Digital Ocean_. You can spin up a "droplet" on their system for your own private use with a public-facing IP address in a matter of a couple of minutes.
+Our initial development machine for this project was an old Dell Vostro 200 (circa 2008) running Fedora 25 with no GUI installed. You could certainly install a GUI (Gnome, KDE etc). You could also use USB flash media to interact with the system completely off-net. The machine sat in our server room and all access to it was via SSH using the PuTTY Windows client. Getting data on and off of the system was done via _wget_ and _pscp_ (part of the PuTTY suite). This particular machine had been retired from office use and was headed for the recycle pile. We were able to crunch ACES files containing 400k application nodes in under 5 minutes. The point is that you don't need a fancy machine to run aceslint against huge datasets.
 
+Another alternative is renting a virtual cloud host. This requires no local hardware and can be done for about $10 per month. The option would require you to interact with the system via SSH. Our host of choice is _Digital Ocean_. You can spin up a "droplet" on their system for your own private use with a public-facing IP address in a matter of a couple of minutes.
 
 
 ##Obtain the source code
