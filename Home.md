@@ -7,7 +7,7 @@ Auditing a dataset for duplicates, overlaps and comment-no-comment errors is fai
 
 * Query the reference VCdb's "basevehicle" table for every app's basevehicle
 * Query a variety of stand-alone tables in the VCdb for every coded attribute in every app
-* Query a variety of specifically-joined tables in the VCdb to validate __combinations__ of coded attributes
+* Query a variety of specifically-joined tables in the VCdb to validate ___combinations___ of coded attributes  
 
 
 
