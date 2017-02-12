@@ -8,5 +8,6 @@ Theses are features that will be implemented in future versions in the order sho
 * Qdb support
 * Detection of questionable notes (Note tags that should be translated to coded values)
 * PCdb validation - check that the parttype is valid and used in a valid position
+* 2-File differential check - what parts and apps are present/missing between file A and File B
 * PIO (parts in operation) calculator (from externally-supplied VIO data)
 * Simple printable catalog (PDF) generator
