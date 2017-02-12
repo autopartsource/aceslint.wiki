@@ -8,7 +8,7 @@ Auditing a dataset for duplicates, overlaps and comment-no-comment errors is fai
 * Query the reference VCdb's "basevehicle" table for every app's basevehicle
 * Query a variety of stand-alone tables in the VCdb for every coded attribute in every app
 * Query a variety of specifically-joined tables in the VCdb to validate ___combinations___ of coded attributes  
-
+  
 
 
  We made a conscious choice to publish some of these tools to a form that could be used outside of our walls - _in vitro_ - on the exported ACES xml file. ACESlint is the one we decided to start with. The name is adapted from the well-known xml validation tool called _xmllint_ . "lint" refers to picking the impurities out of sheep's wool. The motivation to publish is _community_. We hope to raise the level of discourse in our industry about data quality. We hope to connect with other data-oriented people (geeks) in our industry through this discourse.
