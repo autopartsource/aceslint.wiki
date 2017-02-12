@@ -1,5 +1,5 @@
 #Planned Features
-Theses are features that will be implemented in future versions in the order shown. If you are interested in a specific feature, contact lsmith@autopartsource.com.
+Theses are features that will be implemented in future revisions. If you are interested in a specific feature, contact lsmith@autopartsource.com.
 
 * Item-Asset connections extractor (ITEM1:asset1,asset219,asset52,asset90...)
 * Generate new xml file of filtered/translated apps
