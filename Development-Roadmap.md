@@ -8,6 +8,6 @@ Theses are features that will be implemented in future versions in the order sho
 * Detection of questionable notes (Note tags that should be translated to coded values)
 * Qdb support
 * Generation of Epicor/WHI-style assessment spreadsheet output
-* 2-File differential check - what parts and apps are present/missing between file A and File B
 * PIO (parts in operation) calculator (from externally-supplied VIO data)
+* 2-File differential check - what parts and apps are present/missing between file A and File B
 * Simple printable catalog (PDF) generator
