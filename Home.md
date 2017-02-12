@@ -7,7 +7,7 @@ Auditing a dataset for duplicates, overlaps and comment-no-comment errors is fai
 
 * Query the reference VCdb's "basevehicle" table for every app's basevehicle
 * Query a variety of stand-alone tables in the VCdb for every coded attribute in every app
-* Query a variety of specifically-joined tables in the VCdb to validate ___combinations___ of coded attributes for apps that multiple coded attributes
+* Query a variety of specifically-joined tables in the VCdb to validate ___combinations___ of coded attributes for apps that have multiple coded attributes
 
 The last step is where the valuable intellectual property lies. This is the step that detects that although a 2000 Jeep Cherokee _did_ come with a 4-cylinder engine and an "NV3550" transmission, those attributes _did not coincide_ on the same vehicle. In a vacuum, the individual attributes would appear to be valid against the basevehicleid. You _could_ do a simple "all-in-one" join of the 21 VCdb tables to accommodate all the possible permutations of this test, but it would be very resource (CUP time) intensive - even assuming the database tables are appropriately indexed. Don't forget - you are testing potentially several hundred thousand of these scenarios in a row for an ACES file. The approach we took was to pre-identify a distinct list of some of the ten "systems" that make up the VCdb structure. One such system is "engine". If any engine-related attributes are used in an app, the SQL statement's _from_ and _where_ clauses will be built containing all the necessary bits to grab data from tables: vehicletoengineconfig, engineconfig, valves, enginebase and fueldeliveryconfig.
 
