@@ -7,7 +7,7 @@ Theses are features that will be implemented in future revisions. If you are int
 * PCdb validation - check that the parttype is valid and used in a valid position
 * Detection of questionable notes (Note tags that should be translated to coded values)
 * Qdb support
-* Generation of Epicor/WHI-style assessment spreadsheet output
+* Generation of Ecat-style assessment spreadsheet output
 * PIO (parts in operation) calculator (from externally-supplied VIO data)
 * 2-File differential check - what parts and apps are present/missing between file A and File B
 * Simple printable catalog (PDF) generator
