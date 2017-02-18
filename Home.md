@@ -6,8 +6,7 @@ Our internal catalog management system is built on LAMP (Linux Apache MySQL PHP)
 Auditing a dataset for duplicates, overlaps and comment-no-comment errors is fairly straight-forward. You simply import the apps into an array and then sort the array in such a way that pairs-up problems into contiguous array 
 elements. Auditing against the VCdb and PCdb reference databases is vastly more complicated. These are the steps:
 
-* Query the PCdb for every app's part type for validity.
-* Query the PCdb for every app's _combination_ of position and part type for validity.
+* Query the PCdb for every app's combination of position and part type for validity.
 * Query the reference VCdb's "basevehicle" table for every app's basevehicle
 * Query a variety of stand-alone tables in the VCdb for every coded attribute in every app
 * Query a variety of specifically-joined tables in the VCdb to validate ___combinations___ of coded attributes for apps that have multiple coded attributes
