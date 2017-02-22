@@ -4,5 +4,4 @@ Theses are features that will be implemented in future revisions. If you are int
 * Generate new xml file of filtered/translated apps
 * Detection of questionable notes (Note tags that should be translated to coded values)
 * Qdb support
-* Ecat-style assessment spreadsheet output
 * 2-File differential check - what parts and apps are present/missing between file A and File B
